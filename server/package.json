@@ -35,9 +35,11 @@
     "zod": "^4.4.3"
   },
   "scripts": {
-    "dev": "ts-node-dev --respawn --transpile-only src/app.ts",
-    "lint": "eslint .",
-    "format": "prettier --write ."
+  "dev": "ts-node-dev --respawn --transpile-only src/app.ts",
+  "build": "tsc",
+  "start": "node dist/app.js",
+  "lint": "eslint .",
+  "format": "prettier --write ."
   },
   "prisma": {
     "seed": "ts-node prisma/seed.ts"
